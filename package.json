@@ -1,0 +1,62 @@
+{
+  "name": "tabby-places-manager",
+  "version": "0.1.0",
+  "description": "Places manager start page for Tabby: connection type tiles (Local, WSL, SSH, COM, Telnet), search, quick connect, folders and editing of hosts and groups",
+  "keywords": [
+    "tabby-plugin",
+    "tabby",
+    "ssh",
+    "telnet",
+    "serial",
+    "wsl",
+    "connection-manager"
+  ],
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "webpack --mode production",
+    "watch": "webpack --mode development --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
+    "pack-release": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/pack-release.ps1"
+  },
+  "author": "Fires04",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fires04/FireTabbyManager.git"
+  },
+  "homepage": "https://github.com/Fires04/FireTabbyManager#readme",
+  "bugs": {
+    "url": "https://github.com/Fires04/FireTabbyManager/issues"
+  },
+  "devDependencies": {
+    "@angular/animations": "^15.2.10",
+    "@angular/cdk": "^15.2.9",
+    "@angular/common": "^15.2.10",
+    "@angular/compiler": "^15.2.10",
+    "@angular/core": "^15.2.10",
+    "@angular/forms": "^15.2.10",
+    "@angular/localize": "^15.2.10",
+    "@angular/platform-browser": "^15.2.10",
+    "@angular/platform-browser-dynamic": "^15.2.10",
+    "@ng-bootstrap/ng-bootstrap": "^14.2.0",
+    "@ngx-translate/core": "^14.0.0",
+    "@types/node": "^20.11.0",
+    "ngx-toastr": "^16.2.0",
+    "rxjs": "^7.8.1",
+    "tabby-core": "1.0.231-nightly.0",
+    "tabby-local": "1.0.231-nightly.0",
+    "tabby-settings": "1.0.231-nightly.0",
+    "tabby-terminal": "1.0.231-nightly.0",
+    "ts-loader": "^9.5.1",
+    "typescript": "~4.9.5",
+    "webpack": "^5.90.0",
+    "webpack-cli": "^5.1.4",
+    "zone.js": "~0.13.3"
+  }
+}
